@@ -4,7 +4,7 @@ const os = require('os');
 const axios = require('axios');
 
 const CREDENTIALS_PATH = path.join(os.homedir(), '.insighta', 'credentials.json');
-const API_BASE_URL = process.env.INSIGHTA_API_URL || 'http://localhost:3000';
+const API_BASE_URL = process.env.INSIGHTA_API_URL || 'https://insighta-backend-production-89e8.up.railway.app';
 
 const getCredentials = () => {
     try {
